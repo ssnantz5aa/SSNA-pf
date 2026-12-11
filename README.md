@@ -6,8 +6,8 @@
 
 | 경로 | 설명 | 공개 주소 |
 | --- | --- | --- |
-| `/` | 연락처(전화번호) 포함 버전 | https://ssnantz5aa.github.io/songnaye/ |
-| `/open/` | 전화번호 제외 공개용 버전 | https://ssnantz5aa.github.io/songnaye/open/ |
+| `/` | 연락처(전화번호) 포함 버전 | https://ssnantz5aa.github.io/SSNA-pf/ |
+| `/open/` | 전화번호 제외 공개용 버전 | https://ssnantz5aa.github.io/SSNA-pf/open/ |
 
 두 버전은 `index.html`만 다르고 `assets/`(CSS·JS·로고·사진·영상 썸네일)는 동일합니다.
 각 폴더 안에서 루트 기준 상대경로(`assets/...`)를 쓰므로 하위 경로 배포에서도 그대로 동작합니다.
